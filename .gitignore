@@ -1,0 +1,69 @@
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+build/
+lib/
+out/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependency directories
+jspm_packages/
+.bower_components/
+
+# Editor directories and files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+
+# Optional caches
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+vite-dist/
+vite-cache/
+.eslintcache
+
+# Test output
+test-results/
+junit.xml
+
+# Lockfiles (if you only use one package manager, keep its lockfile)
+# yarn.lock
+# package-lock.json
+# pnpm-lock.yaml

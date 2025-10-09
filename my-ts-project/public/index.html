@@ -1,0 +1,98 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Simple Form</title>
+  </head>
+  <body>
+    <h1>(˵¯͒〰¯͒˵) The Research Helper ( ˘▽˘)っ♨</h1>
+
+    <!-- This form POSTs to /submit on your server -->
+    <form action="/submit" method="POST">
+        <div>
+          <label for="companyName">Company Name</label>
+          <input id="companyName" name="companyName" type="text" required />
+        </div>
+
+        <div>
+            <fieldset>
+                <legend>Language</legend>
+                <label for="HEB">Hebrew</label>
+                <input id="HEB" name="language" type="radio" value="HEB" checked /> <br/>
+                <label for="ENG">English</label>    
+                <input id="ENG" name="language" type="radio" value="ENG" />
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <legend>Web site</legend>
+                <label for="magna">Magna</label>
+                <input id="magna" name="website" type="radio" value="Magna" checked /> <br/>
+                <label for="maya">Maya</label>    
+                <input id="maya" name="website" type="radio" value="Maya" />
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <legend>File Category</legend>
+                <label for="financial_report">financial report</label> 
+                <input id="magna" name="category" type="radio" value="financialReport" checked /><br/>
+                <label for="immidiate_report">immidiate report</label>    
+                <input id="maya" name="category" type="radio" value="immidiateReport" />
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <legend>Year - not selecting will return all years 2017-2024</legend>
+                <input type="checkbox" id="y2017" name="year" value="2017">
+                <label for="y2017">2017</label><br/>
+
+                <input type="checkbox" id="y2018" name="year" value="2018">
+                <label for="y2018">2018</label><br/>
+
+                <input type="checkbox" id="y2019" name="year" value="2019">
+                <label for="y2019">2019</label><br/>
+
+                <input type="checkbox" id="y2020" name="year" value="2020">
+                <label for="y2020">2020</label><br/>
+
+                <input type="checkbox" id="y2021" name="year" value="2021">
+                <label for="y2021">2021</label><br/>
+
+                <input type="checkbox" id="y2022" name="year" value="2022">
+                <label for="y2022">2022</label><br/>
+
+                <input type="checkbox" id="y2023" name="year" value="2023">
+                <label for="y2023">2023</label><br/>
+
+                <input type="checkbox" id="y2024" name="year" value="2024">
+                <label for="y2024">2024</label><br/>
+              
+            </fieldset>
+        </div>
+
+        <div>
+            <fieldset>
+                <legend>Quarter - not selecting will return all quarters</legend>
+                <input type="checkbox" id="q1" name="quarter[]" value="1">
+                <label for="q1">q1</label><br/>
+
+                <input type="checkbox" id="q2" name="quarter[]" value="2">
+                <label for="q2">q2</label><br/>
+
+                <input type="checkbox" id="q3" name="quarter[]" value="3">
+                <label for="q3">q3</label><br/>
+
+                <input type="checkbox" id="q4" name="quarter[]" value="4">
+                <label for="q4">q4</label><br/>
+            </fieldset>
+        </div>
+
+
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
